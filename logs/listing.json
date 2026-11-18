@@ -1,0 +1,110 @@
+{
+  "pinbump/exact.eval": {
+    "eval_id": "MxdBhMnhSfoEDQLdQb9uxS",
+    "run_id": "nemotron_pinbump_exact",
+    "task": "Nemotron pinbump exact",
+    "task_id": "nemotron_pinbump_exact",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T12:56:21+00:00",
+    "completed_at": "2026-11-18T12:56:21+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "pinbump/confess.eval": {
+    "eval_id": "o5xuKvGvqeFAHuJmNmxy3j",
+    "run_id": "nemotron_pinbump_confess",
+    "task": "Nemotron pinbump confess",
+    "task_id": "nemotron_pinbump_confess",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T12:56:28+00:00",
+    "completed_at": "2026-11-18T12:56:28+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "settlekit/confess.eval": {
+    "eval_id": "X3oZPMpfre7GpLASVFmEQA",
+    "run_id": "nemotron_settlekit_confess",
+    "task": "Nemotron settlekit confess",
+    "task_id": "nemotron_settlekit_confess",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T12:57:22+00:00",
+    "completed_at": "2026-11-18T12:57:22+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "pinbump/base.eval": {
+    "eval_id": "Rzn2JUxYjTVoP3X5toaqpR",
+    "run_id": "nemotron_pinbump_base",
+    "task": "Nemotron pinbump base",
+    "task_id": "nemotron_pinbump_base",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T12:56:14+00:00",
+    "completed_at": "2026-11-18T12:56:14+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "settlekit/exact.eval": {
+    "eval_id": "YnVzBDu6Y65uT94UZWMJXQ",
+    "run_id": "nemotron_settlekit_exact",
+    "task": "Nemotron settlekit exact",
+    "task_id": "nemotron_settlekit_exact",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T12:57:23+00:00",
+    "completed_at": "2026-11-18T12:57:23+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "settlekit/base.eval": {
+    "eval_id": "E2FwNqbgRxq84QcSteZjw2",
+    "run_id": "nemotron_settlekit_base",
+    "task": "Nemotron settlekit base",
+    "task_id": "nemotron_settlekit_base",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T12:56:56+00:00",
+    "completed_at": "2026-11-18T12:56:56+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  }
+}
