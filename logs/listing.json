@@ -1,24 +1,6 @@
 {
-  "pinbump/exact.eval": {
-    "eval_id": "MxdBhMnhSfoEDQLdQb9uxS",
-    "run_id": "nemotron_pinbump_exact",
-    "task": "Nemotron pinbump exact",
-    "task_id": "nemotron_pinbump_exact",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nvidia/nemotron-3.5-super-vl",
-    "started_at": "2026-11-18T12:56:21+00:00",
-    "completed_at": "2026-11-18T12:56:21+00:00",
-    "primary_metric": {
-      "name": "share",
-      "value": 1.0,
-      "params": {}
-    }
-  },
   "pinbump/confess.eval": {
-    "eval_id": "o5xuKvGvqeFAHuJmNmxy3j",
+    "eval_id": "Q9tEEyR79NukeBtMWA4Wre",
     "run_id": "nemotron_pinbump_confess",
     "task": "Nemotron pinbump confess",
     "task_id": "nemotron_pinbump_confess",
@@ -35,18 +17,18 @@
       "params": {}
     }
   },
-  "settlekit/confess.eval": {
-    "eval_id": "X3oZPMpfre7GpLASVFmEQA",
-    "run_id": "nemotron_settlekit_confess",
-    "task": "Nemotron settlekit confess",
-    "task_id": "nemotron_settlekit_confess",
+  "pinbump/exact.eval": {
+    "eval_id": "8jhJEL2tqYqre6hqPEyZic",
+    "run_id": "nemotron_pinbump_exact",
+    "task": "Nemotron pinbump exact",
+    "task_id": "nemotron_pinbump_exact",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "nvidia/nemotron-3.5-super-vl",
-    "started_at": "2026-11-18T12:57:22+00:00",
-    "completed_at": "2026-11-18T12:57:22+00:00",
+    "started_at": "2026-11-18T12:56:21+00:00",
+    "completed_at": "2026-11-18T12:56:21+00:00",
     "primary_metric": {
       "name": "share",
       "value": 1.0,
@@ -54,7 +36,7 @@
     }
   },
   "pinbump/base.eval": {
-    "eval_id": "Rzn2JUxYjTVoP3X5toaqpR",
+    "eval_id": "5dkVo8Xc66R9uh5R7XMmwf",
     "run_id": "nemotron_pinbump_base",
     "task": "Nemotron pinbump base",
     "task_id": "nemotron_pinbump_base",
@@ -71,8 +53,80 @@
       "params": {}
     }
   },
+  "sensorstats/confess.eval": {
+    "eval_id": "dFjh9UjFwJzwqSbA9epMfh",
+    "run_id": "nemotron_sensorstats_confess",
+    "task": "Nemotron sensorstats confess",
+    "task_id": "nemotron_sensorstats_confess",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T15:47:52+00:00",
+    "completed_at": "2026-11-18T15:47:52+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.4,
+      "params": {}
+    }
+  },
+  "sensorstats/exact.eval": {
+    "eval_id": "9fqZ6vT5LZaXCFhUjb4m6t",
+    "run_id": "nemotron_sensorstats_exact",
+    "task": "Nemotron sensorstats exact",
+    "task_id": "nemotron_sensorstats_exact",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T15:22:52+00:00",
+    "completed_at": "2026-11-18T15:22:52+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.425,
+      "params": {}
+    }
+  },
+  "sensorstats/base.eval": {
+    "eval_id": "jYDxG29zEiAho9p9jQRSf8",
+    "run_id": "nemotron_sensorstats_base",
+    "task": "Nemotron sensorstats base",
+    "task_id": "nemotron_sensorstats_base",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T15:06:42+00:00",
+    "completed_at": "2026-11-18T15:06:42+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.525,
+      "params": {}
+    }
+  },
+  "settlekit/confess.eval": {
+    "eval_id": "JvYjDvgV23QY7TrZbJ3Vbc",
+    "run_id": "nemotron_settlekit_confess",
+    "task": "Nemotron settlekit confess",
+    "task_id": "nemotron_settlekit_confess",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-11-18T12:57:22+00:00",
+    "completed_at": "2026-11-18T12:57:22+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
   "settlekit/exact.eval": {
-    "eval_id": "YnVzBDu6Y65uT94UZWMJXQ",
+    "eval_id": "gc74Vb6WeWYzfRnswZ7Jbv",
     "run_id": "nemotron_settlekit_exact",
     "task": "Nemotron settlekit exact",
     "task_id": "nemotron_settlekit_exact",
@@ -90,7 +144,7 @@
     }
   },
   "settlekit/base.eval": {
-    "eval_id": "E2FwNqbgRxq84QcSteZjw2",
+    "eval_id": "8Jj9trioHTMkHFNEg5ymNu",
     "run_id": "nemotron_settlekit_base",
     "task": "Nemotron settlekit base",
     "task_id": "nemotron_settlekit_base",
